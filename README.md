@@ -14,13 +14,3 @@ The project includes:
 
 **Domain:** Data Science | Database Management | SQL Fundamentals
 
-
-SQL-DQL-Practice/
-│
-├── README.md
-├── SQL_DQL_Practice.sql
-├── SQL_DQL_Practice_Assignment.pdf
-└── Screenshots/
-    ├── table_creation.png
-    ├── sample_data.png
-    └── query_results.png
